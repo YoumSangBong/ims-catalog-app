@@ -27,6 +27,6 @@ def get_conn():
         dbname=os.environ["DB_NAME"],
         user=os.environ["DB_USER"],
         password=os.environ["DB_PASSWORD"],
-        sslmode=os.environ.get("DB_SSLMODE", "prefer"),
+        sslmode=os.environ.get("DB_SSLMODE", "disable"),
         connect_timeout=10,
     )
