@@ -11,7 +11,7 @@
 해설 .md (정본) → build_outputs.py → chunks.jsonl / insert.sql / Dify용 txt
                                   → Cloud SQL 테이블(청크 텍스트+메타데이터+embedding vector(768))
                                   → embed_chunks.py (Vertex gemini-embedding-001)
-Streamlit → 검색 함수 (코사인 유사도 + WHERE 필터) → LLM 프롬프트에 근거로 넣기
+Streamlit → 검색 함수 (코사인 유사도 + WHERE 필터) → Claude API(Sonnet 5.5) 프롬프트에 근거로 넣기
 ```
 
 ## pgvector 쉽게 말하면
